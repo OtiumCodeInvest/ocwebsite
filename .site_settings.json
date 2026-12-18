@@ -1,0 +1,8 @@
+{
+  "pages_enabled": false,
+  "branch": "main",
+  "repo_visibility": "public",
+  "site_name": "ocwebsite",
+  "repo_url": "https://github.com/OtiumCodeInvest/ocwebsite.git",
+  "custom_domain": "www.otiumcode.com"
+}

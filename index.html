@@ -26,15 +26,32 @@
         }
 
         .header {
-            text-align: right;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
             padding: 10px 0;
+        }
+        .header-nav {
+            display: flex;
+            gap: 15px;
+        }
+        .header-lang {
+            text-align: right;
         }
         .header a {
             color: #888;
             text-decoration: none;
-            margin-left: 10px;
             font-size: 0.9em;
             cursor: pointer;
+        }
+        .header-lang a {
+            margin-left: 10px;
+        }
+        .header-lang a:first-child {
+            margin-left: 0;
+        }
+        .header a:hover {
+            color: #ccc;
         }
         .header a.active {
             color: #fff;
@@ -368,8 +385,14 @@
 
 <div class="container">
     <div class="header">
-        <a href="#da" id="lang-da">Dansk</a> | 
-        <a href="#en" id="lang-en">English</a>
+        <div class="header-nav">
+            <a href="index.html" class="active" data-i18n="nav_home">Home</a>
+            <a href="downloads.html" data-i18n="nav_downloads">Downloads</a>
+        </div>
+        <div class="header-lang">
+            <a href="#da" id="lang-da">Dansk</a> | 
+            <a href="#en" id="lang-en">English</a>
+        </div>
     </div>
 
     <!-- 3D Shadow Illusion Logo Canvas Container -->
@@ -543,6 +566,8 @@
     // --- Translation Dictionary ---
 const translations = {
     en: {
+            nav_home: "Home",
+            nav_downloads: "Downloads",
             about_p1: "We specialize in developing machine learning models, implementing end-to-end AI products from data collection, building annotation tools, training neural networks, and optimizing inference.",
             about_p2: "Currently training specialist language models that are cheaper to run, do not require an internet connection, and are GDPR safe by design.",
             about_p3: "Rather than relying on off-the-shelf black boxes, we design and train tailored neural network architectures engineered from the ground up for the exact constraints, data distributions, and performance targets of your problem domain.",
@@ -578,6 +603,8 @@ const translations = {
             msg_err: "Oops! There was a problem sending your message."
     },
     da: {
+            nav_home: "Forside",
+            nav_downloads: "Downloads",
             about_p1: "Vi specialiserer os i at udvikle maskinlæringsmodeller, implementere end-to-end AI-produkter fra dataindsamling, bygge annotationsværktøjer, træne neurale netværk og optimere inferens.",
             about_p2: "Vi træner i øjeblikket specialiserede sprogmodeller, som er billigere i drift, ikke kræver internetforbindelse og er GDPR-sikre af design.",
             about_p3: "I stedet for standard løsninger designer og træner vi skræddersyede neurale netværksarkitekturer, konstrueret fra bunden til de præcise begrænsninger, datadistributioner og driftskrav, dit domæne stiller.",
