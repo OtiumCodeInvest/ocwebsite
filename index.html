@@ -10,8 +10,8 @@
             -webkit-tap-highlight-color: transparent;
         }
         body {
-            background-color: #121212;
-            color: #e0e0e0;
+            background-color: #e0e0e0;
+            color: #1a1a1a;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             margin: 0;
             padding: 0;
@@ -20,7 +20,7 @@
         }
         
         .container {
-            max-width: 800px;
+            max-width: 100%;
             margin: 0 auto;
             padding: 20px;
         }
@@ -49,7 +49,6 @@
             margin-bottom: 40px;
             background-color: #626262;
             border-radius: 6px;
-            border: 1px solid #333;
             overflow: hidden;
             cursor: crosshair;
             touch-action: pan-y;
@@ -66,7 +65,7 @@
         .about-section {
             margin-bottom: 40px;
             padding: 30px;
-            background-color: #151515;
+            background-color: #dcdcdc;
             border-radius: 6px;
             border-left: 4px solid #4CAF50;
             font-size: 1.1rem;
@@ -82,16 +81,16 @@
         .projects-section {
             margin-bottom: 40px;
             padding: 30px 20px;
-            background-color: #1a1a1a;
+            background-color: #dcdcdc;
             border-radius: 6px;
-            border: 1px solid #2a2a2a;
+            border: 1px solid #ccc;
             position: relative;
         }
         .projects-section h2 {
-            color: #fff;
+            color: #1a1a1a;
             margin-top: 0;
             margin-bottom: 20px;
-            border-bottom: 1px solid #333;
+            border-bottom: 1px solid #ccc;
             padding-bottom: 10px;
         }
         .carousel-wrapper {
@@ -122,8 +121,8 @@
         }
         .project-card {
             flex: 0 0 calc(100% - 40px);
-            background: #222222;
-            border: 1px solid #333;
+            background: #dcdcdc;
+            border: 1px solid #ccc;
             border-radius: 6px;
             padding: 20px;
             scroll-snap-align: center;
@@ -143,7 +142,7 @@
         .project-img {
             width: 100%;
             height: 100%;
-            background-color: #2a2a2a;
+            background-color: #ccc;
             object-fit: cover;
             display: block;
         }
@@ -164,13 +163,13 @@
         }
         .project-info h3 {
             margin: 0 0 10px 0;
-            color: #fff;
+            color: #1a1a1a;
             font-size: 1.2rem;
         }
         .project-info p {
             margin: 0;
             font-size: 0.95rem;
-            color: #ccc;
+            color: #444;
             line-height: 1.5;
         }
         .carousel-btn {
@@ -203,8 +202,8 @@
             margin-bottom: 40px;
         }
         .profile {
-            background: #171717;
-            border: 1px solid #262626;
+            background: #dcdcdc;
+            border: 1px solid #ccc;
             padding: 25px;
             border-radius: 6px;
             flex: 1;
@@ -218,18 +217,18 @@
         }
         .profile h3 {
             margin: 0 0 5px 0;
-            color: #fff;
+            color: #1a1a1a;
         }
         .profile h4 {
             margin: 0 0 15px 0;
             font-weight: 400;
-            color: #aaa;
+            color: #555;
             font-size: 0.95rem;
         }
         .profile p {
             margin-top: 0;
             font-size: 0.95rem;
-            color: #ccc;
+            color: #444;
             line-height: 1.5;
         }
 
@@ -275,14 +274,14 @@
 
         /* --- Contact Section --- */
         .contact-section {
-            background: #1f1f1f;
-            border: 1px solid #333;
+            background: #dcdcdc;
+            border: 1px solid #ccc;
             padding: 30px;
             border-radius: 6px;
         }
         .contact-section h2 {
             margin-top: 0;
-            color: #fff;
+            color: #1a1a1a;
         }
         form {
             display: flex;
@@ -295,9 +294,9 @@
         }
         input, textarea {
             padding: 12px;
-            background: #2a2a2a;
-            border: 1px solid #444;
-            color: #fff;
+            background: #fff;
+            border: 1px solid #ccc;
+            color: #1a1a1a;
             border-radius: 4px;
             font-family: inherit;
         }
@@ -699,7 +698,7 @@ const translations = {
         const container = document.getElementById('logo-container');
         if (!container) return;
 
-        const BG_HEX = 0x626262;
+        const BG_HEX = 0xdcdcdc;
 
         const scene = new THREE.Scene();
         scene.background = new THREE.Color(BG_HEX);
@@ -743,8 +742,8 @@ const translations = {
         scene.add(light);
 
         const bgMat = new THREE.MeshBasicMaterial({ color: BG_HEX });
-        const logoGreyMat = new THREE.MeshBasicMaterial({ color: 0x6e6e6e, shadowSide: THREE.DoubleSide });
-        const logoGreenMat = new THREE.MeshBasicMaterial({ color: 0x647e68, shadowSide: THREE.DoubleSide });
+        const logoGreyMat = new THREE.MeshBasicMaterial({ color: 0xe0e0e0, shadowSide: THREE.DoubleSide });
+        const logoGreenMat = new THREE.MeshBasicMaterial({ color: 0x78947c, shadowSide: THREE.DoubleSide });
         const shadowCatcherMat = new THREE.ShadowMaterial({ opacity: 0.45 });
 
         const planeGeo = new THREE.PlaneGeometry(3000, 3000);
